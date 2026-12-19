@@ -1,27 +1,33 @@
-Data Analytics portfolio
-## About Me
-I am a BSc Statistical Data Science student
-at the University of Mines and Technology
-(UMaT), Ghana.
+# Student Performance Analysis
 
-I am an aspiring Data Analyst interested in
-using statistics, Python and data visualization
-to solve real-world problems.
+## 1. Introduction
 
-## Technical Skills
+This project analyses student academic performance
+using Python and data analysis techniques.
+
+The purpose is to understand students' performance
+across different academic subjects.
+
+## 2. Objectives
+
+- Calculate average student scores.
+- Identify the best-performing subject.
+- Examine student performance.
+- Visualise academic performance.
+- Present findings and recommendations.
+
+## 3. Tools and Technologies
+
 - Python
-- NumPy
 - Pandas
-- Microsoft Excel
-- Statistics
-- Data Visualization
+- NumPy
+- Matplotlib
+- Jupyter Notebook
 
-## Projects
-1. Student Performance Analysis
-2. Ghana Education Data Analysis
-3. Sales Data Analysis
+# Import the required libraries
 
-## Career Goal
-To develop practical data analytics skills
-and use data-driven insights to support
-better decision-making.
+import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+
+print("All libraries imported successfully!")
